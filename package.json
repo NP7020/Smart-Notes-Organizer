@@ -1,0 +1,15 @@
+{
+  "name": "smart-notes-organizer",
+  "version": "1.0.0",
+  "description": "Organize notes by categories with localStorage",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "rm -rf node_modules && npm install && node server.js"
+  },
+  "author": "iamneo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "puppeteer": "^19.4.0"
+  }
+}

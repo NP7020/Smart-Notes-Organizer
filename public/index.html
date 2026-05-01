@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Notes Organizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Smart Notes Organizer</h1>
+      <p>Create, organize, and browse your notes by category.</p>
+    </header>
+
+    <section class="add-note-card">
+      <h2>Add New Note</h2>
+      <form id="noteForm">
+        <div class="field-grid">
+          <label>
+            Note title
+            <input id="noteTitle" type="text" placeholder="Meeting Notes" required />
+          </label>
+          <label>
+            Category
+            <select id="noteCategory">
+              <option value="personal">Personal</option>
+              <option value="work">Work</option>
+              <option value="ideas">Ideas</option>
+              <option value="reminders">Reminders</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          Note content
+          <textarea id="noteContent" placeholder="Write your note here..." rows="4" required></textarea>
+        </label>
+        <div class="action-row">
+          <button type="submit" class="primary">Add Note</button>
+          <button type="button" id="clearBtn" class="secondary">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="search-card">
+      <div class="search-row">
+        <select id="filterCategory">
+          <option value="">All Categories</option>
+          <option value="personal">Personal</option>
+          <option value="work">Work</option>
+          <option value="ideas">Ideas</option>
+          <option value="reminders">Reminders</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="notes-section">
+      <div class="notes-header">
+        <h2>Your Notes</h2>
+        <span id="notesCount">0 notes</span>
+      </div>
+      <div id="notesGrid" class="notes-grid"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
